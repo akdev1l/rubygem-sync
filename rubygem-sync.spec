@@ -5,7 +5,7 @@ Name: rubygem-%{gem_name}
 Version: 0.5.0
 Release: %autorelease
 Summary: A module that provides a two-phase lock with a counter
-License: BSD
+License: BSD-2-Clause
 URL: https://github.com/ruby/sync
 
 Source0: https://rubygems.org/gems/%{gem_name}-%{version}.gem
