@@ -1,2 +1,3 @@
-/rubygem-sync-*-specs.tgz
 /sync-*.gem
+/noarch
+/.build*
